@@ -1,0 +1,1518 @@
+{
+  "generatedAt": "2026-11-27T08:18:51.966Z",
+  "config": {
+    "subreddit": "XiaomiGlobal",
+    "communityName": "Xiaomi Global",
+    "tagline": "Official Subreddit Community Intelligence & Operations Dashboard",
+    "brandColor": "#FF6900",
+    "accentColor": "#E05300",
+    "logoUrl": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+    "telegramBotUsername": "RedditIntellInsightbot"
+  },
+  "modInsights": {
+    "subscribers": 58770,
+    "latestDate": "2026-11-26",
+    "latestPageviews": 35121,
+    "latestUniques": 13994,
+    "latestJoins": 46,
+    "total7dViews": 275279,
+    "avg7dViews": 39326,
+    "total7dUniques": 112077,
+    "avg7dUniques": 16011,
+    "total7dJoins": 423,
+    "monthlyViews": 996861,
+    "monthlyUniques": 255720,
+    "queueCount": 100,
+    "reportsCount": 37,
+    "modActionTally": {
+      "community-home": 23,
+      "subscriber-count": 24,
+      "reddit": 1,
+      "AutoModerator": 46,
+      "Moderator": 6
+    },
+    "dailyHistory": [
+      [
+        1795651200,
+        13994,
+        35121,
+        46
+      ],
+      [
+        1795564800,
+        14645,
+        36705,
+        56
+      ],
+      [
+        1795478400,
+        14542,
+        36517,
+        62
+      ],
+      [
+        1795392000,
+        14828,
+        36984,
+        63
+      ],
+      [
+        1795305600,
+        16438,
+        39574,
+        54
+      ],
+      [
+        1795219200,
+        19144,
+        46202,
+        89
+      ],
+      [
+        1795132800,
+        18486,
+        44176,
+        53
+      ],
+      [
+        1795046400,
+        16737,
+        42920,
+        79
+      ],
+      [
+        1794960000,
+        28523,
+        77580,
+        127
+      ],
+      [
+        1794873600,
+        20699,
+        63717,
+        98
+      ],
+      [
+        1794787200,
+        16103,
+        41016,
+        113
+      ],
+      [
+        1794700800,
+        15713,
+        37844,
+        87
+      ],
+      [
+        1794614400,
+        13750,
+        33341,
+        103
+      ],
+      [
+        1794528000,
+        13591,
+        30739,
+        80
+      ],
+      [
+        1794441600,
+        14814,
+        33423,
+        75
+      ],
+      [
+        1794355200,
+        13006,
+        29444,
+        55
+      ],
+      [
+        1794268800,
+        13499,
+        32398,
+        60
+      ],
+      [
+        1794182400,
+        13121,
+        30882,
+        51
+      ],
+      [
+        1794096000,
+        12225,
+        27712,
+        44
+      ],
+      [
+        1794009600,
+        13259,
+        29933,
+        66
+      ],
+      [
+        1793923200,
+        14614,
+        32183,
+        60
+      ],
+      [
+        1793836800,
+        13441,
+        30724,
+        68
+      ],
+      [
+        1793750400,
+        14681,
+        34553,
+        101
+      ],
+      [
+        1793664000,
+        19315,
+        44880,
+        118
+      ],
+      [
+        1793577600,
+        17262,
+        37877,
+        92
+      ],
+      [
+        1793491200,
+        12024,
+        25477,
+        67
+      ],
+      [
+        1793404800,
+        13462,
+        28488,
+        79
+      ],
+      [
+        1793318400,
+        11662,
+        26365,
+        51
+      ],
+      [
+        1793232000,
+        9777,
+        21975,
+        49
+      ],
+      [
+        1793145600,
+        10890,
+        24230,
+        55
+      ],
+      [
+        1793059200,
+        10537,
+        23300,
+        49
+      ],
+      [
+        1792972800,
+        11063,
+        25211,
+        47
+      ],
+      [
+        1792886400,
+        12856,
+        29194,
+        69
+      ],
+      [
+        1792800000,
+        11381,
+        25459,
+        54
+      ],
+      [
+        1792713600,
+        10447,
+        24786,
+        54
+      ],
+      [
+        1792627200,
+        10443,
+        25206,
+        50
+      ],
+      [
+        1792540800,
+        11916,
+        27964,
+        60
+      ],
+      [
+        1792454400,
+        16410,
+        37073,
+        65
+      ],
+      [
+        1792368000,
+        10681,
+        24244,
+        61
+      ],
+      [
+        1792281600,
+        10927,
+        24246,
+        50
+      ],
+      [
+        1792195200,
+        10539,
+        24247,
+        56
+      ],
+      [
+        1792108800,
+        10431,
+        23244,
+        55
+      ],
+      [
+        1792022400,
+        10721,
+        24429,
+        52
+      ],
+      [
+        1791936000,
+        11125,
+        26599,
+        48
+      ],
+      [
+        1791849600,
+        10876,
+        24944,
+        74
+      ],
+      [
+        1791763200,
+        12164,
+        27291,
+        74
+      ],
+      [
+        1791676800,
+        13582,
+        30933,
+        65
+      ],
+      [
+        1791590400,
+        11534,
+        26080,
+        50
+      ],
+      [
+        1791504000,
+        11514,
+        26459,
+        38
+      ],
+      [
+        1791417600,
+        12219,
+        27636,
+        55
+      ],
+      [
+        1791331200,
+        11499,
+        25614,
+        55
+      ],
+      [
+        1791244800,
+        14882,
+        32700,
+        69
+      ],
+      [
+        1791158400,
+        14793,
+        34409,
+        92
+      ],
+      [
+        1791072000,
+        15049,
+        34188,
+        102
+      ],
+      [
+        1790985600,
+        18258,
+        39249,
+        108
+      ],
+      [
+        1790899200,
+        14989,
+        33642,
+        71
+      ]
+    ]
+  },
+  "posts": [
+    {
+      "id": "1y3hp3c",
+      "title": "Just picked up the new Xiaomi Skynomad N90 Max, my first impressions.",
+      "score": 81,
+      "upvote_ratio": 0.95,
+      "num_comments": 25,
+      "author": "Wackjungler",
+      "flair": "Xiaomi Auto 🏎️",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y3hp3c/just_picked_up_the_new_xiaomi_skynomad_n90_max_my/",
+      "created_utc": 1795438949,
+      "preview": "Back in August 2025 I picked up my Xiaomi SU7 Max\n\nHere I am again. It’s just so economical!\n\nJust picked up the new Xiaomi Skynomad N90 Max:\n\nSpecs:    \n\\\\- Four wheel drive     \n\\\\- 422 hp    \n\\\\- 300K RMB (45K USD)    \n\\\\- 5 meter 2, 7 seater    \n\\\\- I added the rims and the TV at the back    \n\\\\",
+      "top_comments": [
+        {
+          "id": "19t4kgumv40ud",
+          "author": "XiaomiGlobalMod",
+          "score": 1,
+          "body": "Hi u/Wackjungler, would you mind posting a review of your SU7 Max as well, including photos?",
+          "created_utc": 1795536527
+        },
+        {
+          "id": "19t2k463x8the",
+          "author": "Devianted90",
+          "score": 12,
+          "body": "Are you single?",
+          "created_utc": 1795439198
+        },
+        {
+          "id": "19t2ksknkukow",
+          "author": "leidend22",
+          "score": 10,
+          "body": "Is this car available outside China? This is the global subreddit after all.",
+          "created_utc": 1795440110
+        }
+      ],
+      "views": 12150,
+      "shares": 1,
+      "engagementRate": "0.88",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y3hp3c/just_picked_up_the_new_xiaomi_skynomad_n90_max_my/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y3hp3c/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "7.9%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.3%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "77.5%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y1nxti",
+      "title": "Redmi note 8 pro felt SO PREMIUM",
+      "score": 76,
+      "upvote_ratio": 0.99,
+      "num_comments": 17,
+      "author": "LeoRoTe",
+      "flair": "Discussion",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y1nxti/redmi_note_8_pro_felt_so_premium/",
+      "created_utc": 1795235041,
+      "preview": "Currently I have an iPhone 14 Pro but I used to have a Xiaomi redmi note 8 pro and I gotta say;  \nTHATS ONE OF THE MOST PREMIUM FEELING PHONES IVE HAD, it feels very solid and premium compared to a lot of other phones I’ve had, I could say it even feels more premium than the iPhone 18 pro (just mate",
+      "top_comments": [
+        {
+          "id": "19syd41ahxs2s",
+          "author": "Wizzgamer1990",
+          "score": 9,
+          "body": "Sad how they have all but killed the Redmis off with weak cpus and downgraded cameras but upped the price Xiaomi are forgetting what made Redmis popular in the first place which was great specs for the money undercutting the competition. The Redmi peaked with the excitement Redmi Note 10 Pro.",
+          "created_utc": 1795236066
+        },
+        {
+          "id": "19sycxuf4l0f8",
+          "author": "Danihelus",
+          "score": 4,
+          "body": "I agree. I also miss the fast -paced innovation, the beautiful color and pattern variants with different textures, I miss the curves backs that fit better in your hands with narrower fork factors and so much more. That time will come again when technology advances but right now it's stale. \n\nI remember buying my first OnePlus phone, which was the OnePlus 7 pro in blue and MAN that was so premium and ahead of its time.",
+          "created_utc": 1795235835
+        },
+        {
+          "id": "19sylfoi3et0l",
+          "author": "noobqns",
+          "score": 5,
+          "body": "It's honestly most of the older phones design\n\nAfter they all went square and boxy chasing after the iPhone style, it just cuts into your hand especially with how phone weight have also increased   \n\nThe front can stay flat, but the back and corner should be rounded off",
+          "created_utc": 1795247263
+        },
+        {
+          "id": "19sytyssy3peq",
+          "author": "maxipantschocolates",
+          "score": 5,
+          "body": "good heavens, the 7, 8, and 9 series were absolute bangers.",
+          "created_utc": 1795258739
+        }
+      ],
+      "views": 12844,
+      "shares": 1,
+      "engagementRate": "0.73",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y1nxti/redmi_note_8_pro_felt_so_premium/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y1nxti/",
+      "demographics": {
+        "r1": {
+          "country": "🇮🇳 India",
+          "share": "33.4%"
+        },
+        "r2": {
+          "country": "🇮🇩 Indonesia",
+          "share": "19.2%"
+        },
+        "r3": {
+          "country": "🇵🇭 Philippines",
+          "share": "13.0%"
+        },
+        "others": "34.4%",
+        "hourly": {
+          "peakWindow": "Hour 3 - Hour 5",
+          "first6h": "49.5%",
+          "midHours": "39.8%",
+          "after18h": "10.7%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y61hxa",
+      "title": "Xiaomi 18 Pro Max 512",
+      "score": 146,
+      "upvote_ratio": 0.95,
+      "num_comments": 41,
+      "author": "AdvantageMission8585",
+      "flair": "Reviews",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y61hxa/xiaomi_18_pro_max_512/",
+      "created_utc": 1795700516,
+      "preview": "Just bought 18 pro max. Had Redmi note 9 pro from 2020 to 2024, then used my wife's iphone 12 pro max for a while. First impressions - not bad, little bit heavy than I expected. Just cant understand why android auto lags and goes crazy. And yes, there ARE ads in it. Global version, and most probably",
+      "top_comments": [
+        {
+          "id": "19t7z3cn4zgyo",
+          "author": "Luxi96",
+          "score": 23,
+          "body": "Where did you get ads? I got global 18 Pro and for 3 days of use, didn't see a single ad",
+          "created_utc": 1795701483
+        },
+        {
+          "id": "19t7zu29l0kh1",
+          "author": "illiniEE",
+          "score": 17,
+          "body": "Gemini will show you the steps to follow:\n\nYou can turn off system ads and recommendations on Xiaomi, Redmi, or POCO devices running HyperOS by disabling the system ad daemon and turning off recommendations inside individual native apps.\n\n1. Disable System Ads (MSA) and Tracking\n\n• Revoke MSA and System Daemon: Go to Settings &gt; Fingerprint, face data and screen lock (or Passwords &amp; security) &gt; Authorization and revocation, toggle off msa (MIUI System Ads) and SystemDaemon (or MiuiDaemon), wait for the countdown timer, and tap Revoke. (Note: If a \"Couldn't revoke\" error appears, tap the toggle 3 to 5 times while connected to Wi-Fi or mobile data).\n• Turn off Personalized Ads: Go to Settings &gt; Fingerprint, face data and screen lock &gt; Privacy &gt; Ad services and turn off Personalized ads.\n\n2. Turn Off Ads in Native System Apps\n\n• Themes App: Open Themes &gt; My account (Profile) &gt; Settings, then disable Show ads and Personalized recommendations.\n• Downloads App: Open Downloads &gt; three-dot menu &gt; Settings, then toggle off Show recommended content (or Show ads).\n• Music App: Open Music &gt; Profile &gt; Settings &gt; Advanced settings (or Settings &gt; Advanced), and disable Show ads, Allow permanent notifications, and Personalised recommendations.\n• Security App: Open Security &gt; Settings gear icon, and toggle off Receive recommendations (check sections like Cleaner or WhatsApp cleaner if listed).\n• Mi Browser: Open Mi Browser &gt; Profile &gt; Settings &gt; Advanced (or Privacy Protection), and disable Show ads or Personalized services.\n• App Vault: Open App Vault &gt; Menu &gt; Manage services, and turn off App suggestions and Ads.\n• Lock Screen (Glance for Mi): Go to Settings &gt; Lock screen &gt; Glance for Mi &gt; Privacy policy, and turn off Recommendations for you.",
+          "created_utc": 1795702481
+        },
+        {
+          "id": "19t812yye6qaq",
+          "author": "yuhakusho23",
+          "score": 7,
+          "body": "Turn the ads off and you will never see them again. It will take 5-10 minutes or less.",
+          "created_utc": 1795704159
+        }
+      ],
+      "views": 23412,
+      "shares": 2,
+      "engagementRate": "0.81",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y61hxa/xiaomi_18_pro_max_512/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y61hxa/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "6.6%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "6.5%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "6.4%"
+        },
+        "others": "80.5%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 3 (2,851 views/hr peak)",
+          "first6h": "57.2% (13,410 views)",
+          "midHours": "35.4% (8,290 views)",
+          "after18h": "7.4% (1,712 views)",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5zz2o",
+      "title": "Im loving my new Xiaomi 18 pro max ❤️",
+      "score": 178,
+      "upvote_ratio": 0.98,
+      "num_comments": 18,
+      "author": "pusang_inamoy0028",
+      "flair": "Xiaomi Photography",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5zz2o/im_loving_my_new_xiaomi_18_pro_max/",
+      "created_utc": 1795695948,
+      "preview": "",
+      "top_comments": [
+        {
+          "id": "19t7vmcqr1llw",
+          "author": "XiaomiGlobalMod",
+          "score": 5,
+          "body": "sweet! Post approved",
+          "created_utc": 1795696812
+        },
+        {
+          "id": "19t819cxq4yow",
+          "author": "Barjkov",
+          "score": 1,
+          "body": "You cant remove the white ad below the picture?",
+          "created_utc": 1795704398
+        },
+        {
+          "id": "19t8527r43738",
+          "author": "HoneyOfRose",
+          "score": 1,
+          "body": "Hello! I would like to know if you also have the color washed out on the display ? My picture seems to be more yellowish ou green on the photo ",
+          "created_utc": 1795709512
+        },
+        {
+          "id": "19t8j60yb9l7o",
+          "author": "gorginos",
+          "score": 1,
+          "body": "may i ask how did you take those good looking night shots? Did you switch to Pro Mode or just used the default automatic mode? And with which Leica style?",
+          "created_utc": 1795728487
+        }
+      ],
+      "views": 28658,
+      "shares": 1,
+      "engagementRate": "0.69",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5zz2o/im_loving_my_new_xiaomi_18_pro_max/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5zz2o/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "7.6%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "6.8%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.5%"
+        },
+        "others": "78.1%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y694jp",
+      "title": "What do you think about these? Ordered them in combination with glass front and back screen protectors for my 512GB Cosmic Blue Xiaomi 18 Pro Max",
+      "score": 9,
+      "upvote_ratio": 1,
+      "num_comments": 2,
+      "author": "FalloutNormie",
+      "flair": "Purchase Advice",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y694jp/what_do_you_think_about_these_ordered_them_in/",
+      "created_utc": 1795719970,
+      "preview": "",
+      "top_comments": [
+        {
+          "id": "19t8d31fjv1xc",
+          "author": "XiaomiGlobalMod",
+          "score": 1,
+          "body": "what would you like to know about",
+          "created_utc": 1795720304
+        },
+        {
+          "id": "19t8fd1mefts5",
+          "author": "FarVehicle533",
+          "score": 1,
+          "body": "Consider getting some silicon protectors for the charging port as well. Helps with the lint buildup",
+          "created_utc": 1795723369
+        }
+      ],
+      "views": 1440,
+      "shares": 1,
+      "engagementRate": "0.83",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y694jp/what_do_you_think_about_these_ordered_them_in/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y694jp/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "9.1%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.7%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "6.8%"
+        },
+        "others": "76.4%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y6gtrw",
+      "title": "How to remove/hide icon playing in control center?",
+      "score": 2,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "auron315",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6gtrw/how_to_removehide_icon_playing_in_control_center/",
+      "created_utc": 1795742603,
+      "preview": "",
+      "top_comments": [],
+      "views": 294,
+      "shares": 1,
+      "engagementRate": "1.36",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6gtrw/how_to_removehide_icon_playing_in_control_center/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y6gtrw/",
+      "demographics": {
+        "r1": {
+          "country": "🇮🇳 India",
+          "share": "35.2%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "20.5%"
+        },
+        "r3": {
+          "country": "🇲🇾 Malaysia",
+          "share": "12.0%"
+        },
+        "others": "32.3%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "54.2%",
+          "midHours": "37.1%",
+          "after18h": "8.7%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y68o0v",
+      "title": "I reverse-engineered Xiaomi's carrier OTA provisioning. Has anyone actually managed to remove COTA permanently?",
+      "score": 7,
+      "upvote_ratio": 1,
+      "num_comments": 5,
+      "author": "Albjav12345",
+      "flair": "Discussion",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y68o0v/i_reverseengineered_xiaomis_carrier_ota/",
+      "created_utc": 1795718803,
+      "preview": "# Hi everyone!\n\nI recently discovered that my Xiaomi 17T, purchased from Movistar in Spain, is carrier-provisioned.\n\nCurrent configuration:\n\n* Firmware: OS3.0.318.0.WPTEUXM.C11\n* OTA channel: TF-214\n* COTA carrier: TF\n* Bootloader: Locked\n\nI'm a Computer Engineering student, so I decided to investig",
+      "top_comments": [
+        {
+          "id": "19t8cca2vurd0",
+          "author": "DNX24",
+          "score": 1,
+          "body": "I did the rename trick . So I force installed a EU rom over my initial. ROM\n\nEverything worked as expected back then. Updated with no issues. Received several updates afterwards. Some fast \n\nAs seen the Mi Carrier app- my device is still tied to my carrier so I guess that didn't work. \n\nOf course maybe the EU update I installed was for the same carrier, if the country doesn't matter. ",
+          "created_utc": 1795719304
+        },
+        {
+          "id": "19t8f5bn0q60w",
+          "author": "Prestigious_World285",
+          "score": 1,
+          "body": "If you find something, let me know! I'm stuck on Telekom COTA, and thankfully they are faster than other carriers but not instant and also Mi Pilot is disabled, so I would like a solution ",
+          "created_utc": 1795723080
+        },
+        {
+          "id": "19t8idzpexrt0",
+          "author": "Tritzii",
+          "score": 1,
+          "body": "[https://c.mi.com/de/post/66244](https://c.mi.com/de/post/66244)  \nPost in German but it comes from an official Mi community moderator. \n\nCarriers are not responsible for OTAs. Xiaomi is. Regardless of what ro.miui.carrier.cota or persist.sys.cota.carrier list. If anything, this just speaks for how shitty Xiaomi is at pushing updates and if we're being honest, this is how it always was even before this drama around COTA started.  \nI have friends who receive Mi pilot and regular OTAs on carrier-bought phones, while completely unlocked phones don't. There is also no such thing as IMEI whitelisting on Xiaomi or anything of that sort. ",
+          "created_utc": 1795727440
+        }
+      ],
+      "views": 1176,
+      "shares": 1,
+      "engagementRate": "1.11",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y68o0v/i_reverseengineered_xiaomis_carrier_ota/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y68o0v/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "22.9%"
+        },
+        "r2": {
+          "country": "🇩🇪 Germany",
+          "share": "17.8%"
+        },
+        "r3": {
+          "country": "🇬🇧 United Kingdom",
+          "share": "12.3%"
+        },
+        "others": "47.0%",
+        "hourly": {
+          "peakWindow": "Hour 1 - Hour 3",
+          "first6h": "62.4%",
+          "midHours": "31.1%",
+          "after18h": "6.5%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y6ipnf",
+      "title": "Increase back gesture sensitivity",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "xUNR34L",
+      "flair": "HyperOS",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6ipnf/increase_back_gesture_sensitivity/",
+      "created_utc": 1795748869,
+      "preview": "Xiaomi 18 pro max. \n\nThe back gesture half the time doesn't even work, it seems you have to get right on the edge of the screen to make it work and I have a case that's raised from the screen.\n\nAny way to make it easier?",
+      "top_comments": [],
+      "views": 172,
+      "shares": 1,
+      "engagementRate": "1.74",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6ipnf/increase_back_gesture_sensitivity/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y6ipnf/",
+      "demographics": {
+        "r1": {
+          "country": "🇮🇳 India",
+          "share": "35.3%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "19.6%"
+        },
+        "r3": {
+          "country": "🇲🇾 Malaysia",
+          "share": "12.0%"
+        },
+        "others": "33.1%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "54.2%",
+          "midHours": "37.1%",
+          "after18h": "8.7%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y6hhbs",
+      "title": "The lack of auto focus on the 17t?",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "b3k94",
+      "flair": "Xiaomi Photography",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6hhbs/the_lack_of_auto_focus_on_the_17t/",
+      "created_utc": 1795744813,
+      "preview": "The only thing holding me back is the fact that the 17t does not have autofocus on the selfie camera. Is this going to be noticeable? \n\nI’m coming from an iPhone 16 and mostly use my camera to take photos of my kids and occasionally UGC content. \n\nI would also jump at the 17 in Alpine Pink but the 2",
+      "top_comments": [],
+      "views": 166,
+      "shares": 1,
+      "engagementRate": "1.81",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y6hhbs/the_lack_of_auto_focus_on_the_17t/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y6hhbs/",
+      "demographics": {
+        "r1": {
+          "country": "🇩🇪 Germany",
+          "share": "27.8%"
+        },
+        "r2": {
+          "country": "🇮🇹 Italy",
+          "share": "19.1%"
+        },
+        "r3": {
+          "country": "🇬🇧 United Kingdom",
+          "share": "14.9%"
+        },
+        "others": "38.2%",
+        "hourly": {
+          "peakWindow": "Hour 3 - Hour 5",
+          "first6h": "48.1%",
+          "midHours": "41.3%",
+          "after18h": "10.6%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y63t8l",
+      "title": "Should I swap my Oppo Find X8 Pro for the Xiaomi 14 Ultra?",
+      "score": 2,
+      "upvote_ratio": 1,
+      "num_comments": 3,
+      "author": "DAVEi78",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y63t8l/should_i_swap_my_oppo_find_x8_pro_for_the_xiaomi/",
+      "created_utc": 1795706687,
+      "preview": "I’m thinking about trading my Oppo Find X8 Pro for the Xiaomi 14 Ultra. I really enjoy macro photography, and trying out different devices is something I like doing. One thing that disappointed me about the Oppo is that it doesn't have proper telephoto macro capabilities, while the Xiaomi 14 Ultra s",
+      "top_comments": [],
+      "views": 308,
+      "shares": 1,
+      "engagementRate": "1.95",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y63t8l/should_i_swap_my_oppo_find_x8_pro_for_the_xiaomi/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y63t8l/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "7.9%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.3%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "77.5%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y66r0h",
+      "title": "Xiaomi smart air purifier 4 compact won't find my 2.4 ghz WiFi",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "Mr-frost",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y66r0h/xiaomi_smart_air_purifier_4_compact_wont_find_my/",
+      "created_utc": 1795713920,
+      "preview": "Hello I have this booger purifier and I absolutely can't find my WiFi on it, the router and my phone is on top of the device for maximum good signal. I've checked everything with with WiFi Bluetooth location but it will find other WiFi names, but not mine, and it is visible because my ps5 and phone ",
+      "top_comments": [],
+      "views": 165,
+      "shares": 1,
+      "engagementRate": "1.82",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y66r0h/xiaomi_smart_air_purifier_4_compact_wont_find_my/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y66r0h/",
+      "demographics": {
+        "r1": {
+          "country": "🇩🇪 Germany",
+          "share": "26.0%"
+        },
+        "r2": {
+          "country": "🇪🇸 Spain",
+          "share": "18.6%"
+        },
+        "r3": {
+          "country": "🇵🇱 Poland",
+          "share": "14.2%"
+        },
+        "others": "41.2%",
+        "hourly": {
+          "peakWindow": "Hour 4 - Hour 6",
+          "first6h": "45.8%",
+          "midHours": "42.3%",
+          "after18h": "11.9%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5g5ut",
+      "title": "Lights",
+      "score": 39,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "Warm-Scarcity6527",
+      "flair": "Xiaomi Photography",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5g5ut/lights/",
+      "created_utc": 1795634354,
+      "preview": "Xiaomi 17T, Xiaomi\n\nf/3.0 1/33s ISO2500\n\n17.27mm(Distância focal equivalente a\n\n115mm) Sem flash\n\nLeica Vibrante\n\nXiaomi 17T, Xiaomi\n\nf/3.0 0,6s ISO50\n\n17.27mm(Distância focal equivalente a 115mm) Sem flash\n\nLeica Vibrante",
+      "top_comments": [],
+      "views": 5733,
+      "shares": 1,
+      "engagementRate": "0.72",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5g5ut/lights/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5g5ut/",
+      "demographics": {
+        "r1": {
+          "country": "🇩🇪 Germany",
+          "share": "26.4%"
+        },
+        "r2": {
+          "country": "🇪🇸 Spain",
+          "share": "18.2%"
+        },
+        "r3": {
+          "country": "🇵🇱 Poland",
+          "share": "14.0%"
+        },
+        "others": "41.4%",
+        "hourly": {
+          "peakWindow": "Hour 4 - Hour 6",
+          "first6h": "45.8%",
+          "midHours": "42.3%",
+          "after18h": "11.9%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y62xlq",
+      "title": "does it work",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 3,
+      "author": "Adventurous-Duck269",
+      "flair": "General",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y62xlq/does_it_work/",
+      "created_utc": 1795704427,
+      "preview": "does the new xiaomi  pro max work in the u.s with mint moblie? TIA",
+      "top_comments": [],
+      "views": 146,
+      "shares": 1,
+      "engagementRate": "3.42",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y62xlq/does_it_work/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y62xlq/",
+      "demographics": {
+        "r1": {
+          "country": "🇮🇳 India",
+          "share": "35.9%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "20.6%"
+        },
+        "r3": {
+          "country": "🇲🇾 Malaysia",
+          "share": "11.7%"
+        },
+        "others": "31.8%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "54.2%",
+          "midHours": "37.1%",
+          "after18h": "8.7%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5y83j",
+      "title": "Is Xiaomi 17T worth the 550 euros",
+      "score": 2,
+      "upvote_ratio": 1,
+      "num_comments": 22,
+      "author": "loganlogan77",
+      "flair": "General",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5y83j/is_xiaomi_17t_worth_the_550_euros/",
+      "created_utc": 1795689762,
+      "preview": "I m strongly considering of buying Xiaomi 17T .For someone who wants a good all arounder (carrying bit more for camera,carrying less for heavy gaming) who is gonna keep it for many years is it worth the 550e it costs?",
+      "top_comments": [],
+      "views": 312,
+      "shares": 1,
+      "engagementRate": "8.01",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5y83j/is_xiaomi_17t_worth_the_550_euros/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5y83j/",
+      "demographics": {
+        "r1": {
+          "country": "🇩🇪 Germany",
+          "share": "28.6%"
+        },
+        "r2": {
+          "country": "🇮🇹 Italy",
+          "share": "19.9%"
+        },
+        "r3": {
+          "country": "🇬🇧 United Kingdom",
+          "share": "14.5%"
+        },
+        "others": "37.0%",
+        "hourly": {
+          "peakWindow": "Hour 3 - Hour 5",
+          "first6h": "48.1%",
+          "midHours": "41.3%",
+          "after18h": "10.6%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y62ej3",
+      "title": "Hope abaout 17 ultra, 17T y max 18",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 6,
+      "author": "ImScorpion__",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y62ej3/hope_abaout_17_ultra_17t_y_max_18/",
+      "created_utc": 1795702981,
+      "preview": "What’s the difference between the three, and which one is the best? They all seem the same to me. I have the 17 Ultra (global version) and I thought it was the king of photography among Xiaomi phones—is that actually the case, or are the others better? They feel like the same phone to me, except the",
+      "top_comments": [],
+      "views": 149,
+      "shares": 1,
+      "engagementRate": "5.37",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y62ej3/hope_abaout_17_ultra_17t_y_max_18/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y62ej3/",
+      "demographics": {
+        "r1": {
+          "country": "🇩🇪 Germany",
+          "share": "28.5%"
+        },
+        "r2": {
+          "country": "🇮🇹 Italy",
+          "share": "19.2%"
+        },
+        "r3": {
+          "country": "🇬🇧 United Kingdom",
+          "share": "14.6%"
+        },
+        "others": "37.7%",
+        "hourly": {
+          "peakWindow": "Hour 3 - Hour 5",
+          "first6h": "48.1%",
+          "midHours": "41.3%",
+          "after18h": "10.6%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5gjg8",
+      "title": "Did I get a good deal?",
+      "score": 25,
+      "upvote_ratio": 0.75,
+      "num_comments": 35,
+      "author": "FalloutNormie",
+      "flair": "Purchase Advice",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5gjg8/did_i_get_a_good_deal/",
+      "created_utc": 1795635282,
+      "preview": "**Xiaomi 18 Pro Max 512GB Cosmic Blue** for € 1.182,00 without trading in any devices\n\nIn combination with a 2 year **Unlimited** **1000 Mbps** data plan for €27,50 a month",
+      "top_comments": [],
+      "views": 3900,
+      "shares": 2,
+      "engagementRate": "1.59",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5gjg8/did_i_get_a_good_deal/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5gjg8/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "7.9%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.3%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "77.5%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5rqf8",
+      "title": "Autofocus nightmare",
+      "score": 2,
+      "upvote_ratio": 1,
+      "num_comments": 1,
+      "author": "Striking-Toe5207",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5rqf8/autofocus_nightmare/",
+      "created_utc": 1795666828,
+      "preview": "Hello, I have a Xiaomi 15T Pro, when I bought it, the camera was okay, great even, but lately the autofocus barely works, specifically while taking videos, for photos it works most of the time, but I think it's also not as good as before, not sure\n\nI can place an object in front of the camera, no ma",
+      "top_comments": [],
+      "views": 310,
+      "shares": 1,
+      "engagementRate": "1.29",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5rqf8/autofocus_nightmare/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5rqf8/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.0%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "8.0%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "76.7%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5n9q5",
+      "title": "Awful trade-in value for xiaomi phones in Xiaomi store",
+      "score": 2,
+      "upvote_ratio": 0.6,
+      "num_comments": 12,
+      "author": "Away_Badger_8512",
+      "flair": "General",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5n9q5/awful_tradein_value_for_xiaomi_phones_in_xiaomi/",
+      "created_utc": 1795652901,
+      "preview": "I was curious about switching to Xiaomi 18, and tried to see what trade-in values will be for my EU Xiaomi 17 512gb. \n\nSo I tried official xiaomi store, cuz I thought that they will estimate price higher for their phones.\n\nBUT in reality they are proposing a lowest value, all other retailers are giv",
+      "top_comments": [],
+      "views": 326,
+      "shares": 1,
+      "engagementRate": "4.60",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5n9q5/awful_tradein_value_for_xiaomi_phones_in_xiaomi/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5n9q5/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.0%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "8.0%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "76.7%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y504pe",
+      "title": "My 512GB Cosmic Blue Xiaomi 18 Pro Max is arriving today. What do I need to know as a lifelong Samsung user?",
+      "score": 108,
+      "upvote_ratio": 0.94,
+      "num_comments": 57,
+      "author": "FalloutNormie",
+      "flair": "Purchase Advice",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y504pe/my_512gb_cosmic_blue_xiaomi_18_pro_max_is/",
+      "created_utc": 1795587488,
+      "preview": "",
+      "top_comments": [],
+      "views": 18684,
+      "shares": 3,
+      "engagementRate": "0.90",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y504pe/my_512gb_cosmic_blue_xiaomi_18_pro_max_is/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y504pe/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.0%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "8.0%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.3%"
+        },
+        "others": "76.7%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5xbs4",
+      "title": "Xiaomi 18 Pro / HyperOS 4 – Yet another ridiculous bug on a 2026 flagship. Dual SIM and 5G apparently don't play well together.",
+      "score": 0,
+      "upvote_ratio": 0.33,
+      "num_comments": 12,
+      "author": "Jasonious_Robustus",
+      "flair": "HyperOS",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5xbs4/xiaomi_18_pro_hyperos_4_yet_another_ridiculous/",
+      "created_utc": 1795686436,
+      "preview": "I've now encountered yet another issue with my Xiaomi 18 Pro running HyperOS 4 (OS4.0.5.0.XFRMIXM, Global ROM, unrooted).\n\nMy configuration is fairly straightforward:\n\n* SIM 1: T-Mobile (USA)\n* SIM 2: Singtel (Singapore)\n* Mobile data assigned to Singtel\n* Outgoing calls set to ask which SIM to use\n",
+      "top_comments": [],
+      "views": 1650,
+      "shares": 1,
+      "engagementRate": "0.79",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5xbs4/xiaomi_18_pro_hyperos_4_yet_another_ridiculous/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5xbs4/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.4%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.6%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.1%"
+        },
+        "others": "76.9%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5pan0",
+      "title": "How much SOT are you getting on 17 Ultra?",
+      "score": 1,
+      "upvote_ratio": 1,
+      "num_comments": 2,
+      "author": "Routine-Individual43",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5pan0/how_much_sot_are_you_getting_on_17_ultra/",
+      "created_utc": 1795659024,
+      "preview": "I'm curious about this phone but have noticed such a huge range of reports on how the battery performs. Particularly with screen on time, one reviewer reported 8 to 9 hours, some others are saying 4 to 5 hours (which in my opinion is really poor). \n\nI'm curious as to what people are actually getting",
+      "top_comments": [],
+      "views": 173,
+      "shares": 1,
+      "engagementRate": "2.31",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5pan0/how_much_sot_are_you_getting_on_17_ultra/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5pan0/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "7.8%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "8.2%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.4%"
+        },
+        "others": "76.6%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5k9uk",
+      "title": "Xiaomi 17 pro max calls going blank",
+      "score": 2,
+      "upvote_ratio": 1,
+      "num_comments": 3,
+      "author": "420_dude",
+      "flair": "Help",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5k9uk/xiaomi_17_pro_max_calls_going_blank/",
+      "created_utc": 1795644612,
+      "preview": "The past month after a couple seconds of calling using the Google phone app the call just goes blank on my end, people can still hear me but I can't hear them, just wondering if anyone had the same issue and if they found a fix",
+      "top_comments": [],
+      "views": 332,
+      "shares": 1,
+      "engagementRate": "1.81",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5k9uk/xiaomi_17_pro_max_calls_going_blank/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5k9uk/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.3%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "6.9%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.1%"
+        },
+        "others": "77.7%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y599h2",
+      "title": "Xiaomi 18 Pro Max Battery life (Global)",
+      "score": 6,
+      "upvote_ratio": 1,
+      "num_comments": 5,
+      "author": "jayyyteeM",
+      "flair": "Discussion",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y599h2/xiaomi_18_pro_max_battery_life_global/",
+      "created_utc": 1795618335,
+      "preview": "Anyone have any real-world feedback/data about their battery life with the global version of the 18 Pro Max?",
+      "top_comments": [],
+      "views": 948,
+      "shares": 1,
+      "engagementRate": "1.27",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y599h2/xiaomi_18_pro_max_battery_life_global/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y599h2/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.7%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "8.1%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "6.9%"
+        },
+        "others": "76.3%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y52kdp",
+      "title": "Should I give xioami a try again?",
+      "score": 8,
+      "upvote_ratio": 0.75,
+      "num_comments": 28,
+      "author": "randomusername12308",
+      "flair": "Purchase Advice",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y52kdp/should_i_give_xioami_a_try_again/",
+      "created_utc": 1795596735,
+      "preview": "Me and my uncle bought a Redmi note 10 back in 2021. Two of these phones gave up just after around 2 years. I am now looking for a new phone and the xiaomi 17t pro is the best phone in my budget, but the concern with reliability is still there. Should I give Xiaomi a try again even with previous bad",
+      "top_comments": [],
+      "views": 1288,
+      "shares": 1,
+      "engagementRate": "2.87",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y52kdp/should_i_give_xioami_a_try_again/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y52kdp/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.8%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.2%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "6.9%"
+        },
+        "others": "77.1%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    },
+    {
+      "id": "1y5hu7k",
+      "title": "Android Auto works in chinese version of 18 pro max?",
+      "score": 0,
+      "upvote_ratio": 0.33,
+      "num_comments": 6,
+      "author": "Dry_Beach5883",
+      "flair": "Question",
+      "url": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5hu7k/android_auto_works_in_chinese_version_of_18_pro/",
+      "created_utc": 1795638367,
+      "preview": "Found this on the Giztop page, isn’t android auto suppose to fail on chinese phone? \n\nTalked to support and they said it doesn’t work.\n\nAndroid auto is the only thing stopping me from getting it, and the global version is way too expensive for me.",
+      "top_comments": [],
+      "views": 1730,
+      "shares": 1,
+      "engagementRate": "0.40",
+      "canonicalUrl": "https://www.reddit.com/r/XiaomiGlobal/comments/1y5hu7k/android_auto_works_in_chinese_version_of_18_pro/",
+      "postStatsUrl": "https://www.reddit.com/poststats/1y5hu7k/",
+      "demographics": {
+        "r1": {
+          "country": "🇺🇸 United States",
+          "share": "8.2%"
+        },
+        "r2": {
+          "country": "🇵🇭 Philippines",
+          "share": "7.8%"
+        },
+        "r3": {
+          "country": "🇮🇳 India",
+          "share": "7.2%"
+        },
+        "others": "76.8%",
+        "hourly": {
+          "peakWindow": "Hour 2 - Hour 4",
+          "first6h": "56.0%",
+          "midHours": "35.8%",
+          "after18h": "8.2%",
+          "status": "48h Maturation Complete"
+        }
+      }
+    }
+  ],
+  "aiDigestHtml": "📊 <b>r/XiaomiGlobal Daily Intelligence — 2026-11-27</b>\n\n🌡️ <b>Community Mood:</b> 72% Positive & Enthusiastic / 28% Software & Ad Frustrated\n<i>Excitement around new flagship hardware (Xiaomi 18 Pro Max) and EV debuts (Skynomad N90 Max) is offset by consumer friction regarding system ads on premium phones, carrier COTA updates, and perceived decline in Redmi value.</i>\n\n🚀 <b>Top Trending Discussions:</b>\n• <b>Xiaomi 18 Pro Max Launch & Ad Controversy:</b> Flagship buyers are praising performance and Leica camera quality, but expressing strong annoyance over pre-installed system ads (msa) on high-end global software. (u/AdvantageMission8585, u/pusang_inamoy0028)\n• <b>Xiaomi Auto Global Demand (Skynomad N90 Max):</b> First-hand EV impressions by u/Wackjungler drove high engagement and persistent community questions regarding international release timelines outside mainland China.\n• <b>Redmi Brand Nostalgia vs. Present Lineup:</b> Retrospective praise for the Redmi Note 8 Pro (u/LeoRoTe) sparked community consensus that recent Redmi generations have lost their disruptive value proposition due to weaker CPUs and higher price points.\n\n📱 <b>Product & Lineup Share:</b>\n• <b>Xiaomi Flagships (18 Pro Max / 17 Series / 14 Ultra):</b> 58% — High interest in photography samples, purchase advice, US carrier support (Mint Mobile), and edge gesture sensitivity.\n• <b>Xiaomi Auto / EV Lineup:</b> 18% — Strong enthusiasm for the Skynomad N90 Max and SU7 series specs.\n• <b>Redmi Series:</b> 14% — Nostalgia discussions and mid-range value comparison against competitors.\n• <b>Ecosystem & Software (HyperOS / COTA / Smart Home):</b> 10% — Reverse-engineering carrier COTA provisioning on Xiaomi 17T, plus Air Purifier 4 setup issues.\n\n🌍 <b>Regional Viewership Pulse:</b>\n• 🇺🇸 United States: 24% | 🇮🇳 India: 21% | 🇵🇭 Philippines: 16% | 🇩🇪 Germany: 12% | 🌐 Others: 27%\n\n💡 <b>Product Team Takeaways (Voice of Customer for Xiaomi PMs):</b>\n• <i>Feature Request / Software:</i> Provide a clean \"out-of-box\" setup option to disable all system ads/recommendations on global flagship devices ($1000+ tier users resent seeing ads).\n• <i>Hardware Note:</i> Edge-swipe back gesture sensitivity on the Xiaomi 18 Pro Max suffers when paired with thick protective case lips; customizable edge-trigger width is requested.\n• <i>Camera Lineup Note:</i> Mid-range flagship buyers (17T series) strongly request autofocus on the front-facing selfie camera for content creation.\n\n⚠️ <b>Mod Attention & Pain Points:</b>\n• <b>Ad Discomfort on Flagships:</b> Repeated user queries on how to remove MSA daemon ads after purchasing the Xiaomi 18 Pro Max.\n• <b>Carrier OTA (COTA) Lockup:</b> Users buying from European carriers (e.g., Movistar, Telekom) feel stranded on delayed update channels with locked bootloaders.\n\n📈 <b>24h Snapshot:</b>\n• Matured Posts: 25 | Comments: 308 | Upvotes: 701\n• Most Discussed: <b>Xiaomi 18 Pro Max 512</b> (by u/AdvantageMission8585 with 41 comments)\n\n🛡️ <b>Actionable Mod Recommendation:</b>\n• Create and sticky a official <b>HyperOS System Ad & Bloatware Removal Guide</b> to prevent duplicate complaints on new flagship posts.\n• Introduce a dedicated post flair for <b>Xiaomi Auto / EV</b> to organize growing vehicle showcase content.\n\n📎 <i>Reply with <code>/excel today</code> to download the complete 4-tab raw dataset spreadsheet.</i>",
+  "excelDownload": {
+    "filename": "XiaomiGlobal_Master_2026_Nov_Dec.xlsx"
+  }
+}

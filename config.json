@@ -1,0 +1,23 @@
+{
+  "subreddit": "XiaomiGlobal",
+  "communityName": "Xiaomi Global",
+  "tagline": "Official Subreddit Community Intelligence & Operations Dashboard",
+  "brandColor": "#FF6900",
+  "accentColor": "#E05300",
+  "logoUrl": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_1.png",
+  "redditApp": {
+    "userAgent": "CommunityIntelligence/2.0"
+  },
+  "features": {
+    "geminiAI": true,
+    "excelExport": true,
+    "telegramAlerts": true,
+    "demographicsEngine": true,
+    "arcticShiftAudit": true
+  },
+  "telegram": {
+    "botUsername": "RedditIntellInsightbot",
+    "cooldownSeconds": 45,
+    "adminId": ""
+  }
+}

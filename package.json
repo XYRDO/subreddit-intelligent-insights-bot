@@ -1,0 +1,22 @@
+{
+  "name": "xiaomi-insights-bot",
+  "version": "1.0.0",
+  "description": "Subreddit Intelligence Engine for r/XiaomiGlobal with Telegram Delivery & Excel Exporter",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node telegram_bot.js",
+    "bot": "node telegram_bot.js",
+    "aggregate": "node aggregator.js",
+    "daily": "node index.js daily",
+    "weekly": "node index.js weekly",
+    "monthly": "node index.js monthly",
+    "test-excel": "node test_excel.js",
+    "test-arctic": "node test_arctic.js"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.15.6",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0"
+  }
+}
